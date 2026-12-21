@@ -1,39 +1,49 @@
-# Fawad Ul Haq
+<p align="center">
+  <img src="banner.png" alt="Fawad Ul Haq, DevOps Engineer" width="100%">
+</p>
 
-Junior DevOps Engineer based in Frankfurt, Germany. Ironhack DevOps & Cloud Computing graduate. Red Hat certified in Cloud-Native Development with OpenShift and Kubernetes.
+# Hi, I'm Fawad Ul Haq
 
-I build CI/CD pipelines, provision cloud infrastructure with Terraform, and deploy containerized microservices on Kubernetes.
+**Cloud & DevOps Engineer** based in the Rhine-Main area, Germany.
+Ironhack DevOps & Cloud Computing graduate, AWS Solutions Architect Associate.
+
+I build and run containerized services: Docker and Kubernetes, CI/CD pipelines, infrastructure as code with Terraform, and monitoring with Prometheus and Grafana. I learn by building real projects and I say plainly what is finished and what is still in progress.
+
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-Fawad_Ul_Haq-0A66C2?logo=linkedin&logoColor=white)](https://www.linkedin.com/in/fawad-ul-haq-9b80101b9)
+
+## Currently building
+
+**[ObservableShop](https://github.com/Faddy01/observable-shop)** — a microservices project with a full observability stack, built week by week.
+
+- **Done (Week 1):** Node.js/Express Product Service with 5 REST endpoints, PostgreSQL migrations, Swagger docs, JSON logs and Prometheus metrics. Multi-stage Docker image. Local stack with Prometheus (scraping the service), Grafana, Elasticsearch, Kibana and Jaeger.
+- **Next:** Order and Payment services, RabbitMQ, Kubernetes on Minikube, tracing and CI/CD.
 
 ## Projects
 
-**[Restauranty — Full-Stack DevOps Pipeline](https://github.com/Faddy01/devops.restauranty1)** — Microservices restaurant platform (4 services + React frontend) deployed on Azure AKS. Terraform for infrastructure provisioning, CI/CD with GitHub Actions + Jenkins, NGINX Ingress, HAProxy, Prometheus/Grafana monitoring, and security hardening (non-root containers, NetworkPolicies, TLS).
+| Project | What it shows |
+|---------|---------------|
+| **[Restauranty](https://github.com/Faddy01/devops.restauranty1)** | Microservices restaurant platform with a React frontend. Terraform for Azure AKS, CI/CD with GitHub Actions and Jenkins, Kubernetes ingress with TLS, HAProxy, NetworkPolicies, non-root containers, Prometheus and Grafana monitoring. |
+| **[OpenShift Microservices Platform](https://github.com/Faddy01/OpenShift-Microservices-Platform)** | Node.js backend with JWT login, MongoDB with a persistent volume, NGINX frontend, an OpenShift Route, an Istio 80/20 traffic split between two backend versions, and a GitHub Actions image build. A small demo. |
+| **[Guestbook](https://github.com/Faddy01/guestbook)** | Go REST API with a multi-stage Docker build and a Kubernetes Deployment with 3 replicas. |
 
-**[OpenShift Microservices Platform](https://github.com/Faddy01/OpenShift-Microservices-Platform)** — Node.js + MongoDB + NGINX on OpenShift with Istio service mesh for A/B traffic splitting, GitHub Actions CI/CD, and Prometheus/Grafana monitoring.
+## Tools
 
-**[Guestbook App](https://github.com/Faddy01/guestbook)** — Go REST API with multi-stage Docker builds, deployed via Kubernetes (3 replicas) and OpenShift Route on IBM Cloud.
+**Containers and orchestration:** Docker, Kubernetes, OpenShift, Helm
+**CI/CD:** GitHub Actions, Jenkins
+**Infrastructure as code:** Terraform, Ansible
+**Cloud:** AWS (EC2, S3, IAM), Azure (AKS, ACR)
+**Monitoring:** Prometheus, Grafana, Elasticsearch, Kibana, Jaeger
+**Networking:** NGINX, HAProxy, Istio
+**Languages:** Python, Bash, JavaScript, Go (basics), HCL
+**OS:** Linux (Ubuntu, RHEL)
 
-## Tools I Use
+## Certifications and training
 
-**Containers & Orchestration:** Docker, Kubernetes, OpenShift, Helm  
-**CI/CD:** GitHub Actions, Jenkins  
-**Infrastructure as Code:** Terraform, Ansible  
-**Cloud:** Azure (AKS, ACR, Key Vault), AWS (EC2, S3, IAM)  
-**Monitoring:** Prometheus, Grafana  
-**Networking:** NGINX Ingress, HAProxy, Istio  
-**Languages:** Python, Bash, JavaScript, HCL  
-**OS:** Linux (RHEL, Ubuntu)
-
-## Certifications
-
-- **Ironhack** — DevOps & Cloud Computing Bootcamp (400+ hours, Mar 2026)
-- **Red Hat / Coursera** — Cloud-Native Development with OpenShift and Kubernetes Specialization (Apr 2026)
-- **Red Hat / Coursera** — Fundamentals of Containers, Kubernetes and OpenShift
-- **Red Hat / Coursera** — Foundations of Red Hat Cloud-native Development
-- **Red Hat / Coursera** — Managing Cloud-native Applications with Kubernetes
-- **Red Hat / Coursera** — Advanced Application Management with Red Hat OpenShift
+- **AWS Certified Solutions Architect – Associate** (SAA-C03)
+- **Kubernetes and Cloud Native Associate** (KCNA)
+- **Ironhack** — DevOps & Cloud Computing Bootcamp, 400+ hours (Jan to Mar 2026)
 
 ## Contact
 
-- [LinkedIn](https://www.linkedin.com/in/fawad-ul-haq-9b80101b9)
+- LinkedIn: [fawad-ul-haq](https://www.linkedin.com/in/fawad-ul-haq-9b80101b9)
 - Email: thegrtkhn@email.com
-- Location: Frankfurt, Germany
