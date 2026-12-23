@@ -46,4 +46,4 @@ I build and run containerized services: Docker and Kubernetes, CI/CD pipelines, 
 ## Contact
 
 - LinkedIn: [fawad-ul-haq](https://www.linkedin.com/in/fawad-ul-haq-9b80101b9)
-- Email: thegrtkhn@email.com
+- Email: thegrtkhn@gmail.com
