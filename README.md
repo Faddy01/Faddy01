@@ -15,8 +15,8 @@ I build and run containerized services: Docker and Kubernetes, CI/CD pipelines, 
 
 **[ObservableShop](https://github.com/Faddy01/observable-shop)** — a microservices project with a full observability stack, built week by week.
 
-- **Done (Week 1):** Node.js/Express Product Service with 5 REST endpoints, PostgreSQL migrations, Swagger docs, JSON logs and Prometheus metrics. Multi-stage Docker image. Local stack with Prometheus (scraping the service), Grafana, Elasticsearch, Kibana and Jaeger.
-- **Next:** Order and Payment services, RabbitMQ, Kubernetes on Minikube, tracing and CI/CD.
+- **Done (Weeks 1 and 2):** Product and Order services in Node.js/Express with REST APIs, each with its own PostgreSQL database. The Order Service gets the price from the Product Service, and stock is reduced when an order is created. Multi-stage, non-root Docker images with health checks. Prometheus metrics from both services, Node Exporter and cAdvisor, and Grafana dashboards.
+- **Next:** automated tests, CI/CD, central logging, tracing, Kubernetes and AWS with Terraform.
 
 ## Projects
 
