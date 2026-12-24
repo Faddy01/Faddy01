@@ -23,7 +23,7 @@ I build and run containerized services: Docker and Kubernetes, CI/CD pipelines, 
 | Project | What it shows |
 |---------|---------------|
 | **[Restauranty](https://github.com/Faddy01/devops.restauranty1)** | Microservices restaurant platform with a React frontend. Terraform for Azure AKS, CI/CD with GitHub Actions and Jenkins, Kubernetes ingress with TLS, HAProxy, NetworkPolicies, non-root containers, Prometheus and Grafana monitoring. |
-| **[OpenShift Microservices Platform](https://github.com/Faddy01/OpenShift-Microservices-Platform)** | Node.js backend with JWT login, MongoDB with a persistent volume, NGINX frontend, an OpenShift Route, an Istio 80/20 traffic split between two backend versions, and a GitHub Actions image build. A small demo. |
+| **[OpenShift Microservices Platform](https://github.com/Faddy01/OpenShift-Microservices-Platform)** | A learning project, work in progress: Node.js backend with a JWT demo, NGINX frontend, OpenShift/Kubernetes manifests (Deployments, Services, PVC, Route), Istio config files and a GitHub Actions image build. It does not work end to end yet. |
 | **[Guestbook](https://github.com/Faddy01/guestbook)** | Go REST API with a multi-stage Docker build and a Kubernetes Deployment with 3 replicas. |
 
 ## Tools
